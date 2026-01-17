@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #1f2937;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 700px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 30px 35px;
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #0f172a;
+}
+
+p {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.botao {
+    display: inline-block;
+    background: #6366f1;
+    color: #ffffff;
+    padding: 12px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.botao:hover {
+    background: #4f46e5;
+    transform: translateY(-2px);
+}
+
+form {
+    margin-top: 25px;
+}
+
+label {
+    font-weight: 500;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"] {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #6366f1;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    background: #22c55e;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+.btn-print {
+    background: #0ea5e9;
+}
+
+.btn-print:hover {
+    background: #0284c7;
+}
+
+.voltar {
+    margin-top: 30px;
+    text-align: center;
+}
+
+@media print {
+    body {
+        background: white;
+        font-size: 14pt;
+    }
+
+    .botao,
+    .voltar,
+    .btn-print {
+        display: none;
+    }
+
+    .container {
+        box-shadow: none;
+        margin: 0;
+    }
+}
